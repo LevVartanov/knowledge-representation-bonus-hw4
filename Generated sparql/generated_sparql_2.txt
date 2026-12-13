@@ -1,0 +1,1 @@
+{"query":"PREFIX ex: \u003chttp:\/\/example.org\/>\nSELECT (COUNT(?emp) AS ?count) WHERE {\n  ?emp a ex:Employee ;\n       ex:department ex:Engineering .\n}"}

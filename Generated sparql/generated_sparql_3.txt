@@ -1,0 +1,1 @@
+{"query":"PREFIX ex: \u003chttp:\/\/example.org\/>\nSELECT ?name WHERE {\n  ?emp a ex:Employee ;\n       ex:name ?name ;\n       ex:hireDate ?date .\n  FILTER(YEAR(?date) = 2023)\n}"}

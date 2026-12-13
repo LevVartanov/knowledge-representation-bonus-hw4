@@ -1,0 +1,2 @@
+{"query":"PREFIX ex: \u003chttp:\/\/example.org\/>\nSELECT ?name ?salary WHERE {\n  ?emp a ex:Employee ;\n       ex:name ?name ;\n       ex:salary ?salary .\n}\nORDER BY DESC(?salary)\nLIMIT 1"}
+------------------------
