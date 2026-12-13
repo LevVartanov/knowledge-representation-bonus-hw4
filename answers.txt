@@ -1,0 +1,8 @@
+Q: Who earns the most?
+A:  Carol earns the most with a salary of 135,000.
+
+Q: How many employees are in Engineering?
+A:  There are 2 employees in the Engineering department.
+
+Q: Show all employees hired in 2023.
+A:  Alice and Bob were hired in 2023.
